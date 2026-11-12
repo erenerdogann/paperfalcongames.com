@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <!-- Crease pattern of the origami bird base, the starting point for most folded birds.
+       Solid lines are mountain folds, dashed lines are valley folds. -->
+  <g fill="#fff" fill-opacity=".09">
+    <path d="M0 0h120v49.7z"/>
+    <path d="M120 120v70.3l120 49.7z"/>
+    <path d="M0 0l49.7 120H120z"/>
+    <path d="M240 0l-49.7 120H240z"/>
+  </g>
+  <g fill="#17443b" fill-opacity=".07">
+    <path d="M240 0H120v49.7z"/>
+    <path d="M0 240V120h49.7z"/>
+    <path d="M120 120H190.3L240 240z"/>
+    <path d="M0 240l120-49.7V240z"/>
+  </g>
+  <g fill="none" stroke="#3f8274" stroke-opacity=".6">
+    <path d="M0 0h240v240H0zM0 0l240 240M240 0L0 240"/>
+    <path stroke-dasharray="7 5" d="M120 0v240M0 120h240M0 0l120 49.7L240 0M240 0l-49.7 120L240 240M240 240l-120-49.7L0 240M0 240l49.7-120L0 0"/>
+  </g>
+</svg>
